@@ -1,13 +1,13 @@
 // Généré par scripts/build-sw.mjs — ne pas éditer à la main.
-const CACHE = 'unydex-20261124230557';
+const CACHE = 'unydex-20261128194329';
 const SHELL = [
   "./",
   "./index.html",
   "./icon.svg",
   "./assets/compte-natif-CB_N_ZW_.js",
-  "./assets/index-BGcgxDUh.js",
+  "./assets/index-CiHcEuq1.js",
   "./assets/index-D5bMjAqh.js",
-  "./assets/index-DCYyA1qt.css",
+  "./assets/index-mo53wX8D.css",
   "./assets/learnsets-vg-yNECzyJ5.js",
   "./assets/scan-worker-RLWO-DSL.js"
 ];
