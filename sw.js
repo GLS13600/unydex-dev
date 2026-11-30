@@ -1,5 +1,5 @@
 // Généré par scripts/build-sw.mjs — ne pas éditer à la main.
-const CACHE = 'unydex-20261129231948';
+const CACHE = 'unydex-20261130085828';
 const SHELL = [
   "./",
   "./index.html",
@@ -7,7 +7,7 @@ const SHELL = [
   "./assets/compte-natif-CB_N_ZW_.js",
   "./assets/index-BE7UqtG4.css",
   "./assets/index-D5bMjAqh.js",
-  "./assets/index-DVqEyki9.js",
+  "./assets/index-ekpwNvum.js",
   "./assets/learnsets-vg-yNECzyJ5.js",
   "./assets/scan-worker-RLWO-DSL.js"
 ];
